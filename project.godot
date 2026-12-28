@@ -1,0 +1,12 @@
+config_version=5
+[application]
+config/name="SMBX • Intro Run"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=1066
+window/size/viewport_height=600
+window/stretch/mode="canvas_items"
+[physics]
+common/physics_ticks_per_second=65
+[rendering]
+renderer/rendering_method="gl_compatibility"
